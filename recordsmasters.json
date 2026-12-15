@@ -502,7 +502,7 @@
       {"epreuve": "Pentathlon", "nom": null, "resultat": null, "annee": null}
     ],
     "filles": [
-      {"epreuve": "60m", "nom": "GRIGOLATO Martine", "resultat": "36\"82", "annee": 2018},
+      {"epreuve": "60m", "nom": "WILLEQUET Gilliane", "resultat": "11\"00", "annee": 2026},
       {"epreuve": "200m", "nom": null, "resultat": null, "annee": null},
       {"epreuve": "300m", "nom": null, "resultat": null, "annee": null},
       {"epreuve": "400m", "nom": null, "resultat": null, "annee": null},
@@ -576,7 +576,7 @@
   },
   "M65_indoor": {
     "garcons": [
-      {"epreuve": "60m", "nom": "COCU Jean-Luc", "resultat": "10\"96", "annee": 2019},
+      {"epreuve": "60m", "nom": "FONTAINE Pascal", "resultat": "8\"84", "annee": 2026},
       {"epreuve": "200m", "nom": null, "resultat": null, "annee": null},
       {"epreuve": "300m", "nom": null, "resultat": null, "annee": null},
       {"epreuve": "400m", "nom": null, "resultat": null, "annee": null},
